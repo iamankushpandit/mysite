@@ -82,12 +82,12 @@
       <div class="card-body">
         <p class="card-kind">Device · firmware</p>
         <h3><a href="#gume">Braino! <span class="repo-name">(Gume)</span></a></h3>
-        <p>A 40-game educational console for young players on a $15 ESP32 touchscreen board. Two-player play over BLE, flashes from the browser, collects nothing.</p>
-        <ul class="tags"><li>C++17</li><li>ESP32</li><li>PlatformIO</li><li>BLE</li><li>GPL-3.0</li></ul>
+        <p>A 40-game learning console for young players. Runs on $15 ESP32 touchscreen boards, the Attaky Cyber Deck Plus and the Anbernic RG40XX V handheld. Two-player play over BLE, flashes from the browser, collects nothing.</p>
+        <ul class="tags"><li>C++17</li><li>ESP32</li><li>Linux</li><li>PlatformIO</li><li>BLE</li><li>GPL-3.0</li></ul>
       </div>
       <footer class="card-foot">
-        <span class="metric" data-metric="stars" title="GitHub stars">★ <b>84</b></span>
-        <span class="metric" data-metric="release" title="Latest release">v5.12.4</span>
+        <span class="metric" data-metric="stars" title="GitHub stars">★ <b>109</b></span>
+        <span class="metric" data-metric="release" title="Latest release">v5.14.0</span>
         <a class="more" href="https://github.com/iamankushpandit/Gume">Repo ↗</a>
       </footer>
     </article>
@@ -175,26 +175,39 @@
 <section id="gume" class="detail wrap" style="--accent:#e25822">
   <div class="detail-head">
     <p class="eyebrow">Device · firmware · since Aug 2026</p>
-    <h2>Braino! <span class="muted">— a 40-game learning console on a Cheap Yellow Display</span></h2>
+    <h2>Braino! <span class="muted">— a 40-game learning console for ESP32 boards and handhelds</span></h2>
   </div>
   <div class="detail-grid">
     <div class="detail-media">
       <img src="https://raw.githubusercontent.com/iamankushpandit/Gume/main/site/assets/lineup.jpg" alt="Six Braino consoles in printed cases of different colours and sizes, running Elements, Chess, Cursive, the home screen, Ludo and Sea Battle." loading="lazy">
+      <a class="video" href="https://www.youtube.com/watch?v=Iru9kjyrbL8">
+        <img src="https://img.youtube.com/vi/Iru9kjyrbL8/maxresdefault.jpg" alt="Braino! Different devices, same console: the video on YouTube" loading="lazy">
+        <span>▶ Different devices, same console</span>
+      </a>
       <a class="video" href="https://www.youtube.com/watch?v=bESbkhq6tcc">
-        <img src="https://img.youtube.com/vi/bESbkhq6tcc/hqdefault.jpg" alt="Braino demo video on YouTube" loading="lazy">
-        <span>▶ Watch the demo</span>
+        <img src="https://img.youtube.com/vi/bESbkhq6tcc/hqdefault.jpg" alt="Braino walkthrough video on YouTube" loading="lazy">
+        <span>▶ Watch the full walkthrough</span>
       </a>
     </div>
     <div class="detail-text">
       <p>
-        Braino is firmware for the ESP32 touchscreen boards that sell for about fifteen
-        dollars. Flash it and the board becomes a handheld console with forty games for
-        young players: tracing letters and cursive, counting, telling the time, flags,
-        states, chess, Ludo, backgammon, Go, sea battle and more. Up to five player
-        profiles with their own scores and an administrator PIN that gates the settings.
+        Braino is a learning console for young players: hand it over and it boots into
+        forty games and nothing else. Tracing letters and cursive, counting, telling the
+        time, money, fractions, flags, states, the periodic table, chess, Ludo,
+        backgammon, Go, sea battle and more. Up to five player profiles with their own
+        scores and levels, a Guest that saves nothing, and an administrator PIN that
+        gates the settings.
       </p>
       <p>
-        Everything is baked into the 3 MB app partition. There is no SD card, no account
+        The same firmware runs on three kinds of device. On the ESP32 touchscreen boards
+        that sell for about fifteen dollars, it flashes from the browser. On the Attaky
+        Cyber Deck Plus, it installs from Attaky's firmware store or the same browser
+        installer, and the deck's keyboard and gamepad drive it. On the Anbernic RG40XX V
+        handheld, a card image replaces the whole system and boots straight into Braino,
+        with HDMI out to a television and sound through headphones.
+      </p>
+      <p>
+        On the ESP32 boards everything is baked into the 3 MB app partition. There is no SD card, no account
         and no data collection. Wi-Fi is used for the clock and a daily
         update-availability check that says nothing about the device. Bluetooth LE is
         off by default; switched on, two consoles in the same room can play chess, Ludo,
@@ -203,11 +216,14 @@
       </p>
       <h3>What is in it</h3>
       <ul class="facts">
-        <li><b>40 games</b> in 82% of a 3 MB flash partition, with no heap allocation anywhere in the firmware.</li>
+        <li><b>40 games</b> in 86% of a 3 MB flash partition, with no heap allocation anywhere in the firmware.</li>
+        <li><b>Every quiz is a course.</b> Each player has a level in each game that rises with right answers and eases back after misses; every question of a level comes up before any repeats, and a missed one returns a few questions later.</li>
+        <li><b>A game left by mistake is still there.</b> Press Home in the middle and coming back asks Carry on or New game.</li>
         <li><b>Flash from the browser</b> over Web Serial, including every past release, so there is always a way back from a bad build.</li>
-        <li><b>Five boards</b> from one source tree: two 2.8-inch CYD variants, a 3.2-inch, a 4-inch ST7796 and the ESP32-S3 Freenove FNK0104B, each described in one profile header.</li>
+        <li><b>One source tree, three kinds of device:</b> five ESP32 boards (two 2.8-inch CYD variants, a 3.2-inch, a 4-inch ST7796 and the ESP32-S3 Freenove FNK0104B), the Attaky Core in the Cyber Deck Plus, and Linux, which builds the same code for a PC window and for the RG40XX V. A d-pad selector reaches every control on the devices with keys.</li>
+        <li><b>Nearby play with a lobby.</b> Two consoles play chess, Go, backgammon or sea battle, and up to four play Ludo; the lobby shows who is in the room, an invitation stands until it is answered, and a game across consoles survives going Home.</li>
         <li><b>Nine themes</b>, every pairing checked against WCAG contrast floors, with generated mock-ups of every screen in every theme.</li>
-        <li><b>Synthesised audio.</b> Every cue and the spoken boot phrase are generated from oscillator and formant scripts; there is not one audio file in the tree.</li>
+        <li><b>Synthesised audio.</b> Every cue, a set of smooth gliding tones, and the spoken boot phrase are generated from oscillator and formant scripts; there is not one audio file in the tree.</li>
         <li><b>A serial console</b> that configures a bench of boards from one JSON file, behind the same PIN as the screens.</li>
         <li><b>Printable enclosures</b> per board, and a 3D-printed case line-up pictured above.</li>
       </ul>
@@ -215,6 +231,9 @@
         <a class="btn primary" href="https://iamankushpandit.github.io/Gume/">Project site &amp; browser flasher</a>
         <a class="btn" href="https://github.com/iamankushpandit/Gume">Source</a>
         <a class="btn" href="https://github.com/iamankushpandit/Gume/releases/latest">Latest release</a>
+        <a class="btn" href="https://github.com/iamankushpandit/Gume/releases/tag/card-rg40xxv-v5.14.0">RG40XX V card image</a>
+        <a class="btn" href="https://fwstore.attaky.com/en/">Attaky firmware store</a>
+        <a class="btn" href="https://iamankushpandit.github.io/Gume/featured.html">Featured in</a>
         <a class="btn" href="https://hackaday.io/project/206948-braino-a-40-game-learning-console-on-a-cyd">Hackaday.io</a>
         <a class="btn" href="https://www.hackster.io/gume-esp32/braino-a-40-game-learning-console-on-a-cyd-f6bbe8">Hackster</a>
         <a class="btn" href="https://www.instructables.com/Braino-a-40-game-Learning-Console-on-a-CYD">Instructables</a>
