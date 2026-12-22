@@ -112,6 +112,7 @@ pre code { background: none; padding: 0; }
 .stats div { border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; background: var(--bg-elev); }
 .stats dt { font-size: .78rem; color: var(--fg-muted); text-transform: uppercase; letter-spacing: .08em; }
 .stats dd { margin: 2px 0 0; font-size: 1.6rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.stats-note { margin: 10px 0 0; font-size: .82rem; color: var(--fg-muted); }
 
 /* ---- project grid ------------------------------------------------- */
 .section-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
